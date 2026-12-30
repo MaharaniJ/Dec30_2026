@@ -1,6 +1,7 @@
 # Dec30_2026
 test
 
------------------------------------------------------
-## This repo contains connecting LLM models with APIs
-------------------------------------------------------
+| Name  | Age |  City    |
+|-------|-----|-------|
+| Alice | 25  | New York |
+| Bob   | 30  | London   |
